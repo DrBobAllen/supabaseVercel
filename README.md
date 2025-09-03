@@ -1,0 +1,2 @@
+# supabaseVercel
+learning new technologies
